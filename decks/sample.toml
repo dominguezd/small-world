@@ -1,0 +1,28 @@
+[[card]]
+title="Sample Dragon"
+monster_type="Dragon"
+attribute="Wind"
+level=4
+attack=2000
+defense=100
+[[card]]
+title="Sample Warrior"
+monster_type="Warrior"
+attribute="Light"
+level=1
+attack=1800
+defense=100
+[[card]]
+title="Sample Magician"
+monster_type="Spellcaster"
+attribute="Wind"
+level=2
+attack=200
+defense=2000
+[[card]]
+title="Sample Healer"
+monster_type="Spellcaster"
+attribute="Water"
+level=3
+attack=400
+defense=1800
